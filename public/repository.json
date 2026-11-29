@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "repository_id": "catos-official",
+  "name": "CatOS Official Repository",
+  "description": "Official package repository for CatOS.",
+  "base_url": "https://catos-packages.bodrtn.workers.dev",
+  "os": "CatOS",
+  "architectures": [
+    "x86_64"
+  ],
+  "channels": [
+    "stable",
+    "testing"
+  ],
+  "catalogs": {
+    "stable": "/catalog/stable.json",
+    "core": "/catalog/core.json",
+    "desktop": "/catalog/desktop.json",
+    "apps": "/catalog/apps.json",
+    "dev": "/catalog/dev.json",
+    "testing": "/catalog/testing.json"
+  },
+  "package_index": "/packages/index.json"
+}
