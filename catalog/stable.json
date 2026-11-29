@@ -1,0 +1,7 @@
+{
+  "repository": "CatOS Official Stable",
+  "format_version": 1,
+  "os": "CatOS",
+  "architecture": "x86_64",
+  "packages": []
+}
